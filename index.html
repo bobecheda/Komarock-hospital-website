@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Komarock Modern Healthcare</title>
+  <meta name="description" content="Komarock Modern Healthcare: 24-hour clinics and services in Komarock, Utawala, Kathwana and Chuka.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#/home" aria-label="Komarock Modern Healthcare, home">
+        <img src="img/logo.png" alt="Komarock Modern Healthcare logo" width="220" height="44">
+      </a>
+
+      <nav class="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="#/home" data-nav="home">Home</a></li>
+          <li><a href="#/about" data-nav="about">About</a></li>
+          <li class="has-menu">
+            <a href="#/clinics" data-nav="clinics">Our Clinics</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="menu-clinics" aria-label="Show clinics">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown dropdown-wide" id="menu-clinics"><ul class="dropdown-grid cols-3" data-list="clinic"></ul></div>
+          </li>
+          <li class="has-menu">
+            <a href="#/services" data-nav="services">Services</a>
+            <button class="menu-toggle" aria-expanded="false" aria-controls="menu-services" aria-label="Show services">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown dropdown-mid" id="menu-services"><ul class="dropdown-grid cols-2" data-list="service"></ul></div>
+          </li>
+          <li class="has-menu">
+            <button class="menu-label" aria-expanded="false" aria-controls="menu-branches" data-nav="branch">Our Branches
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="dropdown" id="menu-branches"><ul class="dropdown-grid" data-list="branch"></ul></div>
+          </li>
+          <li><a href="#/careers" data-nav="careers">Careers</a></li>
+          <li><a href="#/contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="btn btn-call header-call" data-call>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+        <span>Call us</span>
+      </button>
+
+      <button class="burger" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Phone menu -->
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <div class="mobile-menu-head">
+      <span class="mobile-menu-title">Menu</span>
+      <button class="mobile-close" aria-label="Close menu">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <nav aria-label="Phone menu">
+      <ul class="m-list">
+        <li><a href="#/home">Home</a></li>
+        <li><a href="#/about">About</a></li>
+        <li>
+          <button class="m-group" aria-expanded="false" aria-controls="m-clinics">Our Clinics
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="m-sub" id="m-clinics" hidden>
+            <li><a href="#/clinics">All clinics</a></li>
+            <li class="m-sub-items" data-list="clinic-m"></li>
+          </ul>
+        </li>
+        <li>
+          <button class="m-group" aria-expanded="false" aria-controls="m-services">Services
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="m-sub" id="m-services" hidden>
+            <li><a href="#/services">All services</a></li>
+            <li class="m-sub-items" data-list="service-m"></li>
+          </ul>
+        </li>
+        <li>
+          <button class="m-group" aria-expanded="false" aria-controls="m-branches">Our Branches
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button>
+          <ul class="m-sub" id="m-branches" hidden>
+            <li class="m-sub-items" data-list="branch-m"></li>
+          </ul>
+        </li>
+        <li><a href="#/careers">Careers</a></li>
+        <li><a href="#/contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-call btn-block" data-call>Call us</button>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <img src="img/koma_logo.jpg" alt="Komarock Modern Healthcare logo" width="240" height="64">
+        <p>KMH was started in 2006 as a small outpatient clinic. The hospital’s outpatient department also incorporates a Family Healthcare Centre. All general medical and consultation services are offered on a 24-hour basis and at affordable rates.</p>
+        <a class="btn btn-light" href="#/about">Learn more about us</a>
+      </div>
+      <div>
+        <h2 class="footer-title">Quick Links</h2>
+        <ul class="footer-links">
+          <li><a href="#/home">Home</a></li>
+          <li><a href="#/about">About</a></li>
+          <li><a href="#/clinics">Our Clinics</a></li>
+          <li><a href="#/services">Services</a></li>
+          <li><a href="#/careers">Careers</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Branches</h2>
+        <ul class="footer-links footer-branches" data-list="branch-footer"></ul>
+      </div>
+      <div>
+        <h2 class="footer-title">Contact</h2>
+        <ul class="footer-links">
+          <li>Open 24 hours, every day</li>
+          <li><a href="mailto:info@komarockmodernhealthcare.co.ke">info@komarockmodernhealthcare.co.ke</a></li>
+          <li><a class="social" href="https://www.facebook.com/komarockmodern/" target="_blank" rel="noopener">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>©2026 Komarock Modern Healthcare.</p>
+      <p class="concept-note">UI redesign concept created for a User Interface Design course assignment. Official website: komarockmodernhealthcare.co.ke</p>
+    </div>
+  </footer>
+
+  <!-- Phone call bar on clinic, service and branch pages -->
+  <div class="call-bar" hidden>
+    <button class="btn btn-call" data-call>Call us</button>
+    <button class="btn btn-whatsapp" data-call="whatsapp">WhatsApp</button>
+  </div>
+
+  <button class="to-top" aria-label="Back to top" hidden>
+    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Choose a branch to call or message -->
+  <dialog class="branch-dialog" aria-labelledby="branch-dialog-title">
+    <div class="dialog-head">
+      <h2 id="branch-dialog-title">Which branch would you like to contact?</h2>
+      <button class="dialog-close" aria-label="Close">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <p class="dialog-sub">All branches are open 24 hours.</p>
+    <ul class="dialog-list" data-list="branch-dialog"></ul>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
